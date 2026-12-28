@@ -21,7 +21,8 @@ from .parse import DOCS, ROOT
 from .register import NAMES, PERSONS, PLACES, fold as key_of, slug
 
 ASSETS, OUT = ROOT / "stillstand" / "site_assets", ROOT / "site"
-LINKS = ROOT / "data" / "links.json"
+LINKS, GEO = ROOT / "data" / "links.json", ROOT / "data" / "orte_geo.json"
+RULE = {"Gemeinde": "Zürcher Gemeinde", "Siedlung": "Siedlung in der Nähe der nennenden Gemeinden", "Gemeinde CH": "einzige Gemeinde dieses Namens"}
 BUILD = hashlib.sha256(b"".join(p.read_bytes() for p in sorted(ASSETS.glob("*.*")))).hexdigest()[:10]
 SITE = "https://thodel.github.io/stillstandsprotokolle/"
 TITLE = "Zürcher Stillstandsprotokolle"
@@ -29,6 +30,8 @@ DATASET = "https://opendata.swiss/de/dataset/zurcher-stillstandsprotokolle-des-1
 DOI = "https://doi.org/10.5281/zenodo.3985144"
 BY_SA = "https://creativecommons.org/licenses/by-sa/4.0/deed.de"
 VV = "https://thodel.github.io/vernetzte-vormoderne/"
+EHEN = "https://opendata.swiss/de/dataset/ehedaten-kanton-zurich-16-bis-18-jahrhundert"
+EHEPROBE = "Gegenprobe: Vertauscht man die Frauen der Paare, findet dieselbe Suche in der eigenen Gemeinde noch 1,6 statt 671 Heiraten, anderswo 12,6 statt 123. Von den «möglichen» ist also etwa jede zehnte Zufall."
 REPO = "https://github.com/thodel/stillstandsprotokolle"
 NAV = [("index.html", "Gemeinden"), ("r/personen.html", "Personen"), ("r/orte.html", "Orte"), ("s/suche.html", "Suche"), ("daten.html", "Daten und Rechte")]
 MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
@@ -164,6 +167,7 @@ def cover(groups: dict) -> str:
 def registers(docs: dict, P: dict, L: dict, links: dict) -> None:
     letters = '<p class="letters" id="rlet">' + "".join(f'<button type="button" data-l="{c}">{c.upper()}</button>' for c in "abcdefghijklmnopqrstuvwxyz") + "</p>"
     parishes = sorted({d["parish"] for d in docs.values()})
+    geo = json.loads(GEO.read_text()) if GEO.exists() else {}
     shard = lambda i: hashlib.sha1(i.encode()).hexdigest()[:2]
     for kind, reg in (("personen", P), ("orte", L)):
         idx, data = [], defaultdict(dict)
@@ -174,6 +178,8 @@ def registers(docs: dict, P: dict, L: dict, links: dict) -> None:
             if kind == "personen":
                 info += [f"{t}: {e('; '.join(v))}" for t, v in (("Amt, Beruf", x["roles"]), ("Wohnort, Herkunft", x["homes"]), ("Verheiratet mit (laut Protokoll)", [" ".join(reversed(s.split(", "))) for s in x["spouses"]])) if v]
             else:
+                if g := geo.get(i):
+                    info.append(f'Lage: <a href="https://map.geo.admin.ch/#/map?swisssearch={g["lat"]},{g["lon"]}&amp;z=9">Karte von swisstopo</a>, über den Namen bestimmt ({e(RULE[g["rule"]])})')
                 info.append(f"Genannt in: {e(', '.join(x['parishes'][:12]))}{' …' if len(x['parishes']) > 12 else ''}")
             data[shard(i)][i] = {"i": info, "l": lk, "d": [[d, label(docs[d])] for d in x["docs"]]}
         idx.sort(key=lambda r: (fold(r[1]), str(r[5]), r[3]))
@@ -221,6 +227,12 @@ def about(docs, names, P, L, links) -> str:
     rows = "".join(f"<tr><td>{t}</td>" + "".join(f'<td class="pg">{num(cmp_[k].get(c, 0))}</td>' for c in ("opus", "tagger", "gleich", "andere Grenzen", "andere Klasse", "nur Opus", "nur Tagger")) + "</tr>"
                    for k, t in (("PER", "Personen"), ("LOC", "Orte"), ("ORG", "Institutionen")) if k in cmp_)
     extra = (ROOT / "docs" / "beurteilung.html").read_text(encoding="utf-8") if (ROOT / "docs" / "beurteilung.html").exists() else ""
+    st = links.get("stand", {})
+    linked = f"""<h2>Verknüpfungen</h2><ul>
+<li><b>Ehen:</b> Nennt das Protokoll Mann und Frau, wird ihre Heirat in den <a href="{EHEN}">Ehedaten des Kantons Zürich</a> gesucht (Staatsarchiv des Kantons Zürich, <a href="https://doi.org/10.5281/zenodo.11191059">Zenodo</a>, CC BY 4.0).
+{num(st["ehen"])} Personeneinträge haben so mindestens eine Heirat. In der eigenen Gemeinde heisst der Fund «wahrscheinlich», anderswo «möglich». {EHEPROBE}</li>
+<li><b>Vernetzte Vormoderne:</b> Die Personen und Orte stehen auch im gemeinsamen Index <a href="{VV}">Vernetzte Vormoderne</a>. {num(st["vv"])} Personen haben dort eine mögliche Entsprechung in einer anderen Quelle, meist Landvögte, Pfarrer und Bürgermeister.
+Zusammengeführt werden sie nicht. Für alle anderen reicht der Name nicht aus.</li></ul>""" if st else ""
     return f"""<h1>Daten und Rechte</h1>
 <h2>Woher die Texte stammen</h2><p>Der <b>Stillstand</b> war die Aufsichtsbehörde der reformierten Kirchgemeinden im alten Zürcher Stadtstaat, der Vorläufer der heutigen Kirchenpflegen. Unter dem Vorsitz des Pfarrers
 befasste er sich mit Kirchenbesuch, Schule, Armenunterstützung, Ehestreit und Sitten. Das Staatsarchiv des Kantons Zürich hat die Protokolle des 17. Jahrhunderts mit der reformierten Landeskirche transkribiert und
@@ -229,12 +241,11 @@ als TEI-Dateien veröffentlicht: <a href="{DATASET}">Datensatz auf opendata.swis
 Daten und Code: <a href="{REPO}">GitHub</a>. Diese Seite ist kein Angebot des Staatsarchivs; massgeblich sind der Datensatz und die Originale.</p>
 <h2>Was hier verändert wurde</h2><ul><li>Der Wortlaut ist unverändert. Ergänzungen der Bearbeiter stehen in eckigen Klammern, Randvermerke sind farbig hinterlegt.</li>
 <li>Die Gliederung nach Daten ist neu und folgt einer Regel: Ein Absatz, der mit einem Datum beginnt, eröffnet einen Eintrag. {num(sum(len(d['meetings']) for d in docs))} Einträge wurden so gefunden. Nennt der Text keinen Monat, steht das dabei.</li></ul>
-<h2>Namen</h2><p>Personen, Orte und Institutionen haben zwei Verfahren unabhängig voneinander gesucht: das Sprachmodell <b>Claude Opus 5.6</b> und unser <b>eigenes Modell</b>, das auf der Sammlung Schweizerischer Rechtsquellen trainiert ist
-(<a href="https://github.com/thodel/ssrq_print/blob/main/docs/ERGEBNISSE_lm.md">Beschreibung</a>). Von Opus stammen auch die heutige Namensform, Amt, Wohnort und Ehepartner. Was nur das eigene Modell fand, hat Opus ein zweites Mal beurteilt.
+<h2>Namen</h2><p>Personen, Orte und Institutionen haben zwei Verfahren unabhängig voneinander gesucht: das Sprachmodell <b>Claude Opus 5.6</b> und unser <b>eigenes Modell</b>, das auf der Sammlung Schweizerischer Rechtsquellen trainiert ist (Flair; auf Rechtsquellen gemessen F1 79,4, für Personen 91,1, für Orte 83,5). Von Opus stammen auch die heutige Namensform, Amt, Wohnort und Ehepartner. Was nur das eigene Modell fand, hat Opus ein zweites Mal beurteilt.
 Von {num(sum(by.values()))} Namen fanden beide {num(by['beide'])}, nur Opus {num(by['opus'])}, nur das eigene Modell {num(by['tagger'])}.</p>
 {f'<table class="pieces"><thead><tr><th></th><th class="pg">Opus</th><th class="pg">eigenes Modell</th><th class="pg">gleich</th><th class="pg">andere Grenzen</th><th class="pg">andere Klasse</th><th class="pg">nur Opus</th><th class="pg">nur eigenes</th></tr></thead><tbody>{rows}</tbody></table>' if rows else ''}{extra}
 <h2>Register</h2><p>{num(len(P))} Einträge für Personen, {num(len(L))} für Orte. Ein Personeneintrag steht für einen Namen in einer Gemeinde und kann mehrere Menschen meinen. Steht im Protokoll nur ein Familien- oder Vorname, wird er dem vollen Namen zugeordnet,
-wenn im selben Protokoll nur einer passt; solche Stellen sind gepunktet.</p>{links.get('about', '')}"""
+wenn im selben Protokoll nur einer passt; solche Stellen sind gepunktet.</p>{linked}"""
 
 
 def main() -> None:

@@ -1,32 +1,32 @@
 {
  "PER": {
+  "opus": 39129,
+  "gleich": 33625,
   "tagger": 38013,
-  "nur Tagger": 31036,
-  "nur Tagger, sicher": 28709,
-  "opus": 7739,
-  "gleich": 6157,
-  "andere Grenzen": 1090,
-  "andere Klasse": 305,
-  "nur Opus": 187
+  "andere Grenzen": 3078,
+  "nur Opus": 1025,
+  "andere Klasse": 1401,
+  "nur Tagger": 1089,
+  "nur Tagger, sicher": 947
  },
  "LOC": {
+  "opus": 12648,
+  "gleich": 11543,
   "tagger": 14501,
-  "nur Tagger": 12157,
-  "nur Tagger, sicher": 9955,
-  "opus": 2057,
-  "gleich": 1920,
-  "andere Klasse": 45,
-  "nur Opus": 53,
-  "andere Grenzen": 39
+  "andere Klasse": 426,
+  "andere Grenzen": 247,
+  "nur Tagger": 873,
+  "nur Tagger, sicher": 406,
+  "nur Opus": 432
  },
  "ORG": {
+  "opus": 448,
+  "gleich": 35,
+  "nur Opus": 109,
+  "andere Klasse": 301,
   "tagger": 228,
-  "nur Tagger": 197,
-  "nur Tagger, sicher": 62,
-  "opus": 50,
-  "andere Klasse": 34,
-  "nur Opus": 11,
-  "gleich": 4,
-  "andere Grenzen": 1
+  "nur Tagger": 81,
+  "nur Tagger, sicher": 36,
+  "andere Grenzen": 3
  }
 }

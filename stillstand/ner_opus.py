@@ -14,11 +14,12 @@ import argparse
 import hashlib
 import json
 import random
+import re
 import subprocess
 import tempfile
 import threading
 import time
-from collections import Counter
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 
 from .parse import DOCS, ROOT
@@ -66,12 +67,22 @@ def batches(docs: list[dict]) -> list[dict]:
              "head": f"{d['parish']}, {d['organ']}, {d['kind']} {d['year']}"} for d, ps in out]
 
 
+def locate(text: str, words: str, after: int, taken: list[tuple[int, int]]) -> int:
+    """Where this mention stands, -1 if nowhere. The model lists the names in the order of the text, so «Huber» after «Caspar Huber»
+    is the next Huber, not the one inside the full name: first a free place behind the last name, then any free place, and only then
+    one inside another name («Zürich» in «Ehegericht zu Zürich»). The start of a word goes before the middle of one."""
+    spots = [m.start() for m in re.finditer(f"(?={re.escape(words)})", text)]
+    inside = lambda c: any(a < c + len(words) and c < b for a, b in taken)
+    best = min(spots, key=lambda c: ((c, c + len(words)) in taken, inside(c), c > 0 and text[c - 1].isalpha(), c < after, c), default=-1)
+    return best
+
+
 def parse(answer: str, batch: dict) -> dict | None:
     """None when the answer is not complete."""
     rows = [x.rstrip("\r") for x in answer.strip().splitlines()]
     if not rows or rows[-1].strip() != "END":
         return None
-    ps, names, lost, pos = batch["paras"], [], [], {}
+    ps, names, lost, taken = batch["paras"], [], [], defaultdict(list)
     for raw in rows[:-1]:
         w = [x.strip() for x in raw.split("\t")]
         if len(w) < 3 or not w[0].isdigit() or w[1] not in ("PER", "LOC", "ORG") or not w[2]:
@@ -82,9 +93,9 @@ def parse(answer: str, batch: dict) -> dict | None:
         for j in (k, k + 1, k - 1):
             if not 0 <= j < len(ps):
                 continue
-            c = ps[j][1].find(w[2], pos.get((j, w[2]), 0))
+            c = locate(ps[j][1], w[2], taken[j][-1][1] if taken[j] else 0, taken[j])
             if c >= 0:
-                pos[j, w[2]] = c + len(w[2])
+                taken[j].append((c, c + len(w[2])))
                 w += [""] * (8 - len(w))
                 n = {"p": ps[j][0], "a": c, "b": c + len(w[2]), "t": w[1], "n": w[3]}
                 if w[1] == "PER":

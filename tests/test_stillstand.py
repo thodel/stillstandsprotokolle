@@ -101,3 +101,13 @@ def test_text_of_the_site_is_the_text_of_the_source():
             m = re.search(rf'<p id="a{i}">(.*?)</p>', h, re.S)
             got = re.sub(r"<[^>]+>", "", re.sub(r'<span class="pg">.*?</span> ', "", m[1]))
             assert got == site.e(re.sub(r"[<>]", "", p["t"]))
+
+
+def test_a_short_mention_is_not_put_inside_the_full_name():
+    from stillstand.ner_opus import locate
+    t = "Caspar Huber klagt, der Huber habe Hansen gesehen; das Ehegericht zu Zürich."
+    first = (0, 12)
+    assert locate(t, "Huber", 12, [first]) == 24
+    assert locate(t, "Huber", 12, [first, (24, 29)]) == 7, "no free place left: inside the full name"
+    org = (t.index("Ehegericht"), len(t) - 1)
+    assert locate(t, "Zürich", org[1], [org]) == t.index("Zürich") and locate(t, "Meyer", 0, []) == -1
