@@ -1,0 +1,43 @@
+/* Stillstandsprotokolle: additions on top of style.css (frame of ssrq_print) */
+a.card { display: flex; flex-direction: column; gap: 4px; color: inherit; text-decoration: none; }
+a.card:hover { border-left-color: var(--accent); }
+a.card b { font: 600 1.35rem var(--font-head); color: var(--link); }
+.hero { padding-top: 12px; }
+.figures { font: 1.05rem var(--font-nav); }
+.frm { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; font-family: var(--font-nav); }
+.frm input[type=search], .frm select { font: 1rem var(--font-ui); padding: 7px 10px; border: 1px solid var(--border); background: var(--panel); max-width: 100%; }
+.frm input[type=search] { flex: 0 1 26rem; min-width: min(16rem, 100%); }
+.frm button, .more { font: 600 1rem var(--font-nav); padding: 8px 16px; border: 0; background: var(--accent-dk); color: #fff; cursor: pointer; }
+.letters button { font: .95rem var(--font-nav); margin: 0 2px 4px 0; padding: 3px 8px; border: 1px solid var(--border); background: var(--panel); cursor: pointer; }
+.letters button.on { background: var(--ink); color: #fff; }
+
+/* years covered, one row per parish */
+.cover { background: var(--panel); border: 1px solid var(--border); padding: 12px 16px; overflow-x: auto; }
+.cover svg { display: block; width: 100%; min-width: 560px; height: auto; font: 12px var(--font-nav); }
+.cover text { fill: var(--muted); } .cover a text { fill: var(--link); }
+.cover .yr { fill: var(--cat-ann-dk); } .cover .grid { stroke: var(--border); }
+
+/* a protocol */
+section.sitting { background: var(--panel); border: 1px solid var(--border); border-left: 6px solid var(--cat-source); padding: 6px 22px 12px; margin: 10px 0; }
+section.sitting h2 { font-size: 1.15rem; margin: 8px 0 2px; } section.sitting h2 a { color: inherit; text-decoration: none; }
+.tx p { margin: .5rem 0; font-family: "Junicode", Georgia, serif; font-size: 17px; line-height: 1.6; max-width: 46rem; overflow-wrap: anywhere; }
+.tx .mg { font: .88rem var(--font-nav); color: var(--cat-source-dk); background: var(--hl); padding: 1px 6px; }
+.tx .ed { color: var(--muted); }
+.tx .pg { font: .78rem var(--font-nav); color: var(--muted); background: var(--bg); padding: 1px 6px; margin: 0 2px; white-space: nowrap; }
+.tx p:target, .sitting:target { background: #fff8de; }
+a.ent.guess { border-bottom-style: dotted; }
+.legend span { font: .92rem var(--font-nav); margin-right: 16px; border-bottom: 2px solid; }
+.legend .p { border-color: var(--cat-pers); } .legend .l { border-color: var(--cat-ann); } .legend .o { border-color: #a58fd0; }
+.pn { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font: .98rem var(--font-nav); }
+
+/* registers and search */
+ul.sreg { list-style: none; padding: 0; background: var(--panel); border: 1px solid var(--border); }
+ul.sreg > li { border-top: 1px solid var(--border); font-size: 15px; overflow-wrap: anywhere; } ul.sreg > li:first-child { border-top: 0; }
+ul.sreg summary { padding: 6px 12px; cursor: pointer; } ul.sreg summary:hover { background: var(--bg); }
+ul.sreg .m { color: var(--muted); font-size: .92em; }
+ul.sreg .body { padding: 0 12px 12px 28px; } ul.sreg .body p { margin: 6px 0; } ul.sreg .body ul { margin: 2px 0; padding-left: 1.2rem; }
+.tag { display: inline-block; font: 600 .75rem var(--font-nav); padding: 1px 6px; background: var(--cat-ann-pale); }
+.tag.sicher { background: #cfe6d0; } .tag.maybe { background: var(--cat-source-pale); }
+.hits { list-style: none; padding: 0; }
+.hits li { background: var(--panel); border: 1px solid var(--border); padding: 8px 12px; margin: 6px 0; overflow-wrap: anywhere; }
+.hits .src { font: .95rem var(--font-nav); } .hits .kwic { font-family: "Junicode", Georgia, serif; }

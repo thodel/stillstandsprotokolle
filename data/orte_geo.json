@@ -1,0 +1,2060 @@
+{
+"aarburg": {
+"lat": 47.32471,
+"lon": 7.90659,
+"canton": "AG",
+"rule": "Gemeinde CH"
+},
+"aaruti": {
+"lat": 47.56044,
+"lon": 8.4872,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"adetswil": {
+"lat": 47.3397,
+"lon": 8.84023,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"adletshusen": {
+"lat": 47.26881,
+"lon": 8.77498,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"adliswil": {
+"lat": 47.30827,
+"lon": 8.52527,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"aesch": {
+"lat": 47.33549,
+"lon": 8.43547,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"aeugst-am-albis": {
+"lat": 47.27496,
+"lon": 8.4905,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"aeugstertal": {
+"lat": 47.28371,
+"lon": 8.48673,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"affoltern-am-albis": {
+"lat": 47.28192,
+"lon": 8.44875,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"albis": {
+"lat": 47.27633,
+"lon": 8.5227,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"albisrieden": {
+"lat": 47.37413,
+"lon": 8.49117,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"algier": {
+"lat": 47.34132,
+"lon": 8.35508,
+"canton": "AG",
+"rule": "Siedlung"
+},
+"allenwinden": {
+"lat": 47.30367,
+"lon": 8.78418,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"altikon": {
+"lat": 47.57815,
+"lon": 8.78446,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"altstetten": {
+"lat": 47.39098,
+"lon": 8.48444,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"andelfingen": {
+"lat": 47.58491,
+"lon": 8.69018,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"appenzell": {
+"lat": 47.33293,
+"lon": 9.39623,
+"canton": "AI",
+"rule": "Gemeinde CH"
+},
+"arni": {
+"lat": 47.31816,
+"lon": 8.4214,
+"canton": "AG",
+"rule": "Siedlung"
+},
+"bachelsruti": {
+"lat": 47.2873,
+"lon": 8.74361,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"bachenbulach": {
+"lat": 47.50133,
+"lon": 8.5456,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"bachs": {
+"lat": 47.52876,
+"lon": 8.42573,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"baden": {
+"lat": 47.47017,
+"lon": 8.29215,
+"canton": "AG",
+"rule": "Gemeinde CH"
+},
+"balm": {
+"lat": 47.2462,
+"lon": 8.8089,
+"canton": "SG",
+"rule": "Siedlung"
+},
+"baltenswil": {
+"lat": 47.43052,
+"lon": 8.64205,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"barenberg": {
+"lat": 47.25348,
+"lon": 8.81975,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"baretswil": {
+"lat": 47.34057,
+"lon": 8.86698,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"basel": {
+"lat": 47.55455,
+"lon": 7.59027,
+"canton": "BS",
+"rule": "Gemeinde CH"
+},
+"bassersdorf": {
+"lat": 47.44012,
+"lon": 8.62594,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"bauma": {
+"lat": 47.37467,
+"lon": 8.89359,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"benglen": {
+"lat": 47.36139,
+"lon": 8.63651,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"benken": {
+"lat": 47.65366,
+"lon": 8.65466,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"berg-am-irchel": {
+"lat": 47.56046,
+"lon": 8.59357,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"berlikon": {
+"lat": 47.25173,
+"lon": 8.79785,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"berlingen": {
+"lat": 47.66504,
+"lon": 9.02954,
+"canton": "TG",
+"rule": "Gemeinde CH"
+},
+"bern": {
+"lat": 46.95456,
+"lon": 7.42068,
+"canton": "BE",
+"rule": "Gemeinde CH"
+},
+"bertschikon": {
+"lat": 47.32219,
+"lon": 8.75893,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"bettswil": {
+"lat": 47.33282,
+"lon": 8.88091,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"bietenholz": {
+"lat": 47.41383,
+"lon": 8.68391,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"binz": {
+"lat": 47.35718,
+"lon": 8.62632,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"binzikon": {
+"lat": 47.27623,
+"lon": 8.75776,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"birmensdorf": {
+"lat": 47.3521,
+"lon": 8.43973,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"blasihof": {
+"lat": 47.46209,
+"lon": 8.69623,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"bliggenswil": {
+"lat": 47.36469,
+"lon": 8.86682,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"blitterswil": {
+"lat": 47.38696,
+"lon": 8.86417,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"bonler": {
+"lat": 47.30578,
+"lon": 8.79216,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"bonstetten": {
+"lat": 47.31607,
+"lon": 8.46248,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"boppelsen": {
+"lat": 47.47001,
+"lon": 8.40721,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"bosch": {
+"lat": 47.2474,
+"lon": 8.89432,
+"canton": "SG",
+"rule": "Siedlung"
+},
+"bossikon": {
+"lat": 47.3078,
+"lon": 8.81391,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"boswil": {
+"lat": 47.30139,
+"lon": 8.31394,
+"canton": "AG",
+"rule": "Gemeinde CH"
+},
+"brach": {
+"lat": 47.27857,
+"lon": 8.81481,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"breite": {
+"lat": 47.46055,
+"lon": 8.66183,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"bremgarten": {
+"lat": 47.35048,
+"lon": 8.33928,
+"canton": "AG",
+"rule": "Siedlung"
+},
+"brugg": {
+"lat": 47.47495,
+"lon": 8.1699,
+"canton": "AG",
+"rule": "Gemeinde CH"
+},
+"brunggen": {
+"lat": 47.45055,
+"lon": 8.76637,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"bruschweid": {
+"lat": 47.29762,
+"lon": 8.79752,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"brutten": {
+"lat": 47.47527,
+"lon": 8.67515,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"bruttisellen": {
+"lat": 47.42123,
+"lon": 8.62829,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"bubikon": {
+"lat": 47.26992,
+"lon": 8.80578,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"buch-am-irchel": {
+"lat": 47.5469,
+"lon": 8.62726,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"buchberg": {
+"lat": 47.57336,
+"lon": 8.56075,
+"canton": "SH",
+"rule": "Siedlung"
+},
+"buchenegg": {
+"lat": 47.29583,
+"lon": 8.50847,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"buchs": {
+"lat": 47.45868,
+"lon": 8.44065,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"buel": {
+"lat": 47.26672,
+"lon": 8.89082,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"bulach": {
+"lat": 47.53011,
+"lon": 8.54125,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"bussental": {
+"lat": 47.34725,
+"lon": 8.85794,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"chindismuli": {
+"lat": 47.29284,
+"lon": 8.76997,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"dachsegg": {
+"lat": 47.25309,
+"lon": 8.8894,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"danikon": {
+"lat": 47.44344,
+"lon": 8.40443,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"dattnau": {
+"lat": 47.48085,
+"lon": 8.69852,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"dielsdorf": {
+"lat": 47.4754,
+"lon": 8.4552,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"dienstbach": {
+"lat": 47.26492,
+"lon": 8.82367,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"diessenhofen": {
+"lat": 47.67936,
+"lon": 8.72605,
+"canton": "TG",
+"rule": "Gemeinde CH"
+},
+"dietikon": {
+"lat": 47.40145,
+"lon": 8.38893,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"dietlikon": {
+"lat": 47.42268,
+"lon": 8.61399,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"dorf": {
+"lat": 47.5726,
+"lon": 8.65023,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"dubendorf": {
+"lat": 47.38813,
+"lon": 8.61664,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"durnten": {
+"lat": 47.27485,
+"lon": 8.85738,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"ebmatingen": {
+"lat": 47.35069,
+"lon": 8.64009,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"edikon": {
+"lat": 47.2864,
+"lon": 8.84348,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"effretikon": {
+"lat": 47.42666,
+"lon": 8.69077,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"egg": {
+"lat": 47.29807,
+"lon": 8.69617,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"eglisau": {
+"lat": 47.57235,
+"lon": 8.52305,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"eierbrecht": {
+"lat": 47.35787,
+"lon": 8.58,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"eigental": {
+"lat": 47.56949,
+"lon": 8.60687,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"einsiedeln": {
+"lat": 47.12044,
+"lon": 8.77604,
+"canton": "SZ",
+"rule": "Gemeinde CH"
+},
+"elgg": {
+"lat": 47.47974,
+"lon": 8.86008,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"ellikon-am-rhein": {
+"lat": 47.60551,
+"lon": 8.59852,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"embrach": {
+"lat": 47.50999,
+"lon": 8.59958,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"enge": {
+"lat": 47.36224,
+"lon": 8.52993,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"engelberg": {
+"lat": 47.264,
+"lon": 8.79238,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"ermisriet": {
+"lat": 47.28317,
+"lon": 8.79324,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"ettenhausen": {
+"lat": 47.32272,
+"lon": 8.82646,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"faichruti": {
+"lat": 47.35972,
+"lon": 8.76079,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"fallanden": {
+"lat": 47.37023,
+"lon": 8.63599,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"fehraltorf": {
+"lat": 47.38481,
+"lon": 8.75133,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"feldbach": {
+"lat": 47.23976,
+"lon": 8.78378,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"feuerthalen": {
+"lat": 47.68606,
+"lon": 8.64921,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"fischenthal": {
+"lat": 47.34175,
+"lon": 8.93962,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"flaach": {
+"lat": 47.58341,
+"lon": 8.60194,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"flurlingen": {
+"lat": 47.68343,
+"lon": 8.63572,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"frohmoos": {
+"lat": 47.30184,
+"lon": 8.46119,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"fuchsbuhl": {
+"lat": 47.28523,
+"lon": 8.8127,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"fuchsruti": {
+"lat": 47.27935,
+"lon": 8.79216,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"gamlikon": {
+"lat": 47.31402,
+"lon": 8.49449,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"gerlisberg": {
+"lat": 47.46427,
+"lon": 8.61446,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"geroldswil": {
+"lat": 47.42002,
+"lon": 8.41152,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"gfenn": {
+"lat": 47.39336,
+"lon": 8.64618,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"ghoch": {
+"lat": 47.33393,
+"lon": 8.90369,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"gibswil": {
+"lat": 47.31361,
+"lon": 8.91395,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"gisenhard": {
+"lat": 47.62276,
+"lon": 8.74077,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"glattfelden": {
+"lat": 47.55808,
+"lon": 8.50039,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"gockhausen": {
+"lat": 47.38212,
+"lon": 8.59708,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"goldbach": {
+"lat": 47.32649,
+"lon": 8.5752,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"gossau": {
+"lat": 47.30178,
+"lon": 8.76711,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"gossau-zh": {
+"lat": 47.30526,
+"lon": 8.75998,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"gotschihof": {
+"lat": 47.28741,
+"lon": 8.48472,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"graslikon": {
+"lat": 47.55675,
+"lon": 8.60529,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"greifensee": {
+"lat": 47.36618,
+"lon": 8.67978,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"gruningen": {
+"lat": 47.27938,
+"lon": 8.76205,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"gstein": {
+"lat": 47.27689,
+"lon": 8.80192,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"gupf": {
+"lat": 47.30117,
+"lon": 8.45041,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"gutenswil": {
+"lat": 47.38535,
+"lon": 8.7172,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"gwinden": {
+"lat": 47.38202,
+"lon": 8.38857,
+"canton": "AG",
+"rule": "Siedlung"
+},
+"hadlikon": {
+"lat": 47.28791,
+"lon": 8.85748,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"hallau": {
+"lat": 47.70163,
+"lon": 8.43972,
+"canton": "SH",
+"rule": "Gemeinde CH"
+},
+"hanfgarten": {
+"lat": 47.28968,
+"lon": 8.78146,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"hausen-am-albis": {
+"lat": 47.24545,
+"lon": 8.53346,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"hedingen": {
+"lat": 47.30223,
+"lon": 8.4503,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"hegnau": {
+"lat": 47.38993,
+"lon": 8.6728,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"hellberg": {
+"lat": 47.29331,
+"lon": 8.80429,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"herrliberg": {
+"lat": 47.29676,
+"lon": 8.62921,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"herschmettlen": {
+"lat": 47.28581,
+"lon": 8.8007,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"hettlingen": {
+"lat": 47.54817,
+"lon": 8.71073,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"hinterburg": {
+"lat": 47.3504,
+"lon": 8.8677,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"hinwil": {
+"lat": 47.30289,
+"lon": 8.85042,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"hirslanden": {
+"lat": 47.36218,
+"lon": 8.56857,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"hittnau": {
+"lat": 47.36617,
+"lon": 8.8314,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"hochfelden": {
+"lat": 47.52831,
+"lon": 8.50515,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"hof": {
+"lat": 47.36087,
+"lon": 8.86269,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"hombrechtikon": {
+"lat": 47.252,
+"lon": 8.76849,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"hongg": {
+"lat": 47.40464,
+"lon": 8.49198,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"horgen": {
+"lat": 47.23604,
+"lon": 8.59298,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"hottingen": {
+"lat": 47.37005,
+"lon": 8.56201,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"hubscheren": {
+"lat": 47.25547,
+"lon": 8.49261,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"hundsruggen": {
+"lat": 47.30346,
+"lon": 8.79039,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"huntwangen": {
+"lat": 47.59324,
+"lon": 8.4982,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"husli": {
+"lat": 47.26174,
+"lon": 8.8082,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"hutten": {
+"lat": 47.33756,
+"lon": 8.85967,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"irgenhausen": {
+"lat": 47.36135,
+"lon": 8.79348,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"islisberg": {
+"lat": 47.32311,
+"lon": 8.43909,
+"canton": "AG",
+"rule": "Siedlung"
+},
+"itzikon": {
+"lat": 47.28112,
+"lon": 8.77239,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"jonen": {
+"lat": 47.29601,
+"lon": 8.39331,
+"canton": "AG",
+"rule": "Siedlung"
+},
+"jungholz": {
+"lat": 47.2938,
+"lon": 8.74424,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"kaiserstuhl": {
+"lat": 47.56832,
+"lon": 8.41814,
+"canton": "AG",
+"rule": "Siedlung"
+},
+"kammoos": {
+"lat": 47.26146,
+"lon": 8.83124,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"kapf": {
+"lat": 47.32215,
+"lon": 8.43313,
+"canton": "AG",
+"rule": "Siedlung"
+},
+"kappel-am-albis": {
+"lat": 47.22495,
+"lon": 8.51698,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"kempten": {
+"lat": 47.33411,
+"lon": 8.81182,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"kilchberg": {
+"lat": 47.32249,
+"lon": 8.54335,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"kindhausen": {
+"lat": 47.40601,
+"lon": 8.68217,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"kleinbaretswil": {
+"lat": 47.32181,
+"lon": 8.90261,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"kleinikon": {
+"lat": 47.45788,
+"lon": 8.68647,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"kloten": {
+"lat": 47.45875,
+"lon": 8.58209,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"knonau": {
+"lat": 47.22664,
+"lon": 8.4592,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"kusnacht": {
+"lat": 47.32124,
+"lon": 8.61646,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"kyburg": {
+"lat": 47.45596,
+"lon": 8.74384,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"landikon": {
+"lat": 47.35249,
+"lon": 8.46171,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"langfuhr": {
+"lat": 47.31761,
+"lon": 8.74911,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"langwiesen": {
+"lat": 47.68475,
+"lon": 8.66004,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"laufenriet": {
+"lat": 47.27043,
+"lon": 8.79651,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"leeruti": {
+"lat": 47.2924,
+"lon": 8.73388,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"lenzburg": {
+"lat": 47.38542,
+"lon": 8.18748,
+"canton": "AG",
+"rule": "Gemeinde CH"
+},
+"lindau": {
+"lat": 47.44135,
+"lon": 8.6748,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"litzibuch": {
+"lat": 47.3319,
+"lon": 8.4128,
+"canton": "AG",
+"rule": "Siedlung"
+},
+"lufingen": {
+"lat": 47.48179,
+"lon": 8.59476,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"lutzelsee": {
+"lat": 47.25893,
+"lon": 8.77972,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"luzern": {
+"lat": 47.05473,
+"lon": 8.30089,
+"canton": "LU",
+"rule": "Gemeinde CH"
+},
+"maiwinkel": {
+"lat": 47.32605,
+"lon": 8.87576,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"mannedorf": {
+"lat": 47.25964,
+"lon": 8.69701,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"maschwanden": {
+"lat": 47.23519,
+"lon": 8.42916,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"matzingen": {
+"lat": 47.52972,
+"lon": 8.93531,
+"canton": "TG",
+"rule": "Gemeinde CH"
+},
+"maur": {
+"lat": 47.33485,
+"lon": 8.66511,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"medikon": {
+"lat": 47.32424,
+"lon": 8.78401,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"meilen": {
+"lat": 47.28143,
+"lon": 8.64606,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"mellingen": {
+"lat": 47.42072,
+"lon": 8.27645,
+"canton": "AG",
+"rule": "Gemeinde CH"
+},
+"mettmenstetten": {
+"lat": 47.24554,
+"lon": 8.46291,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"monchaltorf": {
+"lat": 47.31098,
+"lon": 8.71926,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"muliberg": {
+"lat": 47.28215,
+"lon": 8.47952,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"nanikon": {
+"lat": 47.36972,
+"lon": 8.68708,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"neerach": {
+"lat": 47.51075,
+"lon": 8.47211,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"neftenbach": {
+"lat": 47.53901,
+"lon": 8.67329,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"neuburg": {
+"lat": 47.49677,
+"lon": 8.67814,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"neuhausen-am-rheinfall": {
+"lat": 47.6786,
+"lon": 8.59837,
+"canton": "SH",
+"rule": "Gemeinde CH"
+},
+"niederflachs": {
+"lat": 47.51534,
+"lon": 8.53238,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"niederglatt": {
+"lat": 47.49195,
+"lon": 8.50081,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"niederhori": {
+"lat": 47.51002,
+"lon": 8.50373,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"niggital": {
+"lat": 47.2582,
+"lon": 8.86551,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"nurensdorf": {
+"lat": 47.45701,
+"lon": 8.65076,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"oberdurnten": {
+"lat": 47.27639,
+"lon": 8.87142,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"oberembrach": {
+"lat": 47.48964,
+"lon": 8.6335,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"oberhittnau": {
+"lat": 47.35984,
+"lon": 8.82343,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"obermettmenstetten": {
+"lat": 47.24641,
+"lon": 8.46818,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"oberottikon": {
+"lat": 47.29554,
+"lon": 8.78611,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"oberriet": {
+"lat": 47.5717,
+"lon": 8.54161,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"oberuster": {
+"lat": 47.34661,
+"lon": 8.72561,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"oberwetzikon": {
+"lat": 47.32645,
+"lon": 8.79907,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"oberwil-lieli": {
+"lat": 47.34158,
+"lon": 8.39545,
+"canton": "AG",
+"rule": "Siedlung"
+},
+"oberwinterthur": {
+"lat": 47.50398,
+"lon": 8.75699,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"oberwolfhausen": {
+"lat": 47.25914,
+"lon": 8.79707,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"obholz": {
+"lat": 47.46327,
+"lon": 8.62893,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"oetwil-am-see": {
+"lat": 47.2746,
+"lon": 8.71821,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"opfikon": {
+"lat": 47.42878,
+"lon": 8.57322,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"ossingen": {
+"lat": 47.61139,
+"lon": 8.72185,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"ottenbach": {
+"lat": 47.28063,
+"lon": 8.40973,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"ottenhausen": {
+"lat": 47.3444,
+"lon": 8.76417,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"pfaffhausen": {
+"lat": 47.36573,
+"lon": 8.62283,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"pfaffikon": {
+"lat": 47.37028,
+"lon": 8.78183,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"raad": {
+"lat": 47.30494,
+"lon": 8.92236,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"raat": {
+"lat": 47.54607,
+"lon": 8.45877,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"rafz": {
+"lat": 47.61325,
+"lon": 8.5466,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"ramsen": {
+"lat": 47.70657,
+"lon": 8.81933,
+"canton": "SH",
+"rule": "Gemeinde CH"
+},
+"rapperswil": {
+"lat": 47.22806,
+"lon": 8.82408,
+"canton": "SG",
+"rule": "Siedlung"
+},
+"rebacher": {
+"lat": 47.32443,
+"lon": 8.74638,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"rellsten": {
+"lat": 47.33898,
+"lon": 8.89537,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"rheinau": {
+"lat": 47.62741,
+"lon": 8.6115,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"richterswil": {
+"lat": 47.20124,
+"lon": 8.68692,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"rickenbach": {
+"lat": 47.55043,
+"lon": 8.79755,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"riedikon": {
+"lat": 47.33244,
+"lon": 8.71249,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"rifferswil": {
+"lat": 47.2455,
+"lon": 8.49489,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"rinderbrunnen": {
+"lat": 47.31018,
+"lon": 8.77851,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"ringlikon": {
+"lat": 47.35914,
+"lon": 8.47043,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"ringwil": {
+"lat": 47.31422,
+"lon": 8.85546,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"risi": {
+"lat": 47.35935,
+"lon": 8.44589,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"robenhausen": {
+"lat": 47.33246,
+"lon": 8.78589,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"rorbas": {
+"lat": 47.53426,
+"lon": 8.57079,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"rotenstein": {
+"lat": 47.28619,
+"lon": 8.82594,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"rudlingen": {
+"lat": 47.57837,
+"lon": 8.56715,
+"canton": "SH",
+"rule": "Siedlung"
+},
+"ruti": {
+"lat": 47.25825,
+"lon": 8.86078,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"schachen": {
+"lat": 47.54798,
+"lon": 8.51299,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"schaffhausen": {
+"lat": 47.71886,
+"lon": 8.64022,
+"canton": "SH",
+"rule": "Gemeinde CH"
+},
+"schanis": {
+"lat": 47.17056,
+"lon": 9.0613,
+"canton": "SG",
+"rule": "Gemeinde CH"
+},
+"scheller": {
+"lat": 47.26957,
+"lon": 8.58772,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"schirmensee": {
+"lat": 47.23479,
+"lon": 8.77843,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"schlatt": {
+"lat": 47.47145,
+"lon": 8.81992,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"schlieren": {
+"lat": 47.3946,
+"lon": 8.44554,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"schollenberg": {
+"lat": 47.57385,
+"lon": 8.58911,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"schweikhof": {
+"lat": 47.5013,
+"lon": 8.675,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"schwerzenbach": {
+"lat": 47.38289,
+"lon": 8.65347,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"schwobshof": {
+"lat": 47.29796,
+"lon": 8.74117,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"seegraben": {
+"lat": 47.34182,
+"lon": 8.7686,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"seglingen": {
+"lat": 47.57267,
+"lon": 8.52112,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"sellenburen": {
+"lat": 47.34299,
+"lon": 8.48331,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"seuzach": {
+"lat": 47.53481,
+"lon": 8.72435,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"solothurn": {
+"lat": 47.20806,
+"lon": 7.5298,
+"canton": "SO",
+"rule": "Gemeinde CH"
+},
+"spiegelberg": {
+"lat": 47.28899,
+"lon": 8.87347,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"st-gallen": {
+"lat": 47.42358,
+"lon": 9.38851,
+"canton": "SG",
+"rule": "Gemeinde CH"
+},
+"stadel": {
+"lat": 47.5375,
+"lon": 8.46839,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"stafa": {
+"lat": 47.24928,
+"lon": 8.72881,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"stallikon": {
+"lat": 47.32007,
+"lon": 8.49356,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"stammheim": {
+"lat": 47.63343,
+"lon": 8.78426,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"stein-am-rhein": {
+"lat": 47.66553,
+"lon": 8.85758,
+"canton": "SH",
+"rule": "Gemeinde CH"
+},
+"steinmaur": {
+"lat": 47.50018,
+"lon": 8.44768,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"sternen": {
+"lat": 47.35812,
+"lon": 8.45756,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"stettbach": {
+"lat": 47.39402,
+"lon": 8.59405,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"strubikon": {
+"lat": 47.47832,
+"lon": 8.66513,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"sturzikon": {
+"lat": 47.47739,
+"lon": 8.65017,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"sulzbach": {
+"lat": 47.32865,
+"lon": 8.74602,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"tafleten": {
+"lat": 47.27645,
+"lon": 8.81982,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"tagelswangen": {
+"lat": 47.43188,
+"lon": 8.6721,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"tagernau": {
+"lat": 47.2944,
+"lon": 8.75676,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"tagerst": {
+"lat": 47.29885,
+"lon": 8.49116,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"tegerfelden": {
+"lat": 47.56059,
+"lon": 8.28558,
+"canton": "AG",
+"rule": "Gemeinde CH"
+},
+"teufen": {
+"lat": 47.5486,
+"lon": 8.56904,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"teufenthal": {
+"lat": 47.32698,
+"lon": 8.12948,
+"canton": "AG",
+"rule": "Gemeinde CH"
+},
+"thalheim-an-der-thur": {
+"lat": 47.58198,
+"lon": 8.74527,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"thalwil": {
+"lat": 47.28745,
+"lon": 8.5604,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"tobeli": {
+"lat": 47.27219,
+"lon": 8.88881,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"toss": {
+"lat": 47.48629,
+"lon": 8.70717,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"tossriederen": {
+"lat": 47.56555,
+"lon": 8.54347,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"trullikon": {
+"lat": 47.64582,
+"lon": 8.68233,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"truttikon": {
+"lat": 47.6324,
+"lon": 8.72961,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"turbenthal": {
+"lat": 47.43282,
+"lon": 8.87604,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"uetzikon": {
+"lat": 47.26163,
+"lon": 8.73925,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"uhwiesen": {
+"lat": 47.67086,
+"lon": 8.63556,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"uitikon": {
+"lat": 47.36658,
+"lon": 8.45429,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"unterottikon": {
+"lat": 47.29348,
+"lon": 8.77727,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"unterrifferswil": {
+"lat": 47.24788,
+"lon": 8.49335,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"unterwagenburg": {
+"lat": 47.49004,
+"lon": 8.64664,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"unterwetzikon": {
+"lat": 47.31762,
+"lon": 8.79351,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"urdorf": {
+"lat": 47.38089,
+"lon": 8.42744,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"uster": {
+"lat": 47.35183,
+"lon": 8.72271,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"uznach": {
+"lat": 47.22495,
+"lon": 8.98573,
+"canton": "SG",
+"rule": "Gemeinde CH"
+},
+"veltheim": {
+"lat": 47.51358,
+"lon": 8.71867,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"volken": {
+"lat": 47.5764,
+"lon": 8.62905,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"volketswil": {
+"lat": 47.39486,
+"lon": 8.68196,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"waberg": {
+"lat": 47.34504,
+"lon": 8.83052,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wadenswil": {
+"lat": 47.20575,
+"lon": 8.64943,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"wald": {
+"lat": 47.28374,
+"lon": 8.91625,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"walenstadt": {
+"lat": 47.12103,
+"lon": 9.3477,
+"canton": "SG",
+"rule": "Gemeinde CH"
+},
+"wallisellen": {
+"lat": 47.4199,
+"lon": 8.59129,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"waltenschwil": {
+"lat": 47.33403,
+"lon": 8.29691,
+"canton": "AG",
+"rule": "Gemeinde CH"
+},
+"wandhuslen": {
+"lat": 47.2804,
+"lon": 8.81738,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wappenswil": {
+"lat": 47.32131,
+"lon": 8.87209,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wasterkingen": {
+"lat": 47.59747,
+"lon": 8.46832,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"waswies": {
+"lat": 47.33454,
+"lon": 8.85917,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wattwil": {
+"lat": 47.29384,
+"lon": 9.086,
+"canton": "SG",
+"rule": "Gemeinde CH"
+},
+"wechsel": {
+"lat": 47.27172,
+"lon": 8.81022,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"weiach": {
+"lat": 47.55514,
+"lon": 8.43544,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"weisslingen": {
+"lat": 47.43277,
+"lon": 8.77446,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"wellenberg": {
+"lat": 47.24194,
+"lon": 8.75924,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wernetshausen": {
+"lat": 47.29744,
+"lon": 8.8674,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"werrikon": {
+"lat": 47.36239,
+"lon": 8.70116,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wettswil": {
+"lat": 47.33659,
+"lon": 8.47644,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wettswil-am-albis": {
+"lat": 47.33649,
+"lon": 8.47152,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"wetzikon": {
+"lat": 47.32245,
+"lon": 8.80632,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"widenswil": {
+"lat": 47.26043,
+"lon": 8.81425,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"widerzell": {
+"lat": 47.25461,
+"lon": 8.81599,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wil": {
+"lat": 47.61008,
+"lon": 8.50158,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"wila": {
+"lat": 47.41175,
+"lon": 8.84573,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"wildberg": {
+"lat": 47.41844,
+"lon": 8.8178,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"wildsberg": {
+"lat": 47.35666,
+"lon": 8.69214,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wiler": {
+"lat": 47.55778,
+"lon": 8.61432,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"windlach": {
+"lat": 47.54022,
+"lon": 8.46708,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"winterberg": {
+"lat": 47.45607,
+"lon": 8.69139,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"winterthur": {
+"lat": 47.49905,
+"lon": 8.72023,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"wissenbach": {
+"lat": 47.29166,
+"lon": 8.87188,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"witikon": {
+"lat": 47.35801,
+"lon": 8.59068,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wolfhausen": {
+"lat": 47.25687,
+"lon": 8.79938,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wollishofen": {
+"lat": 47.34074,
+"lon": 8.52881,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wolsen": {
+"lat": 47.26042,
+"lon": 8.42715,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wulflingen": {
+"lat": 47.5102,
+"lon": 8.69065,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"wuppenau": {
+"lat": 47.49629,
+"lon": 9.10955,
+"canton": "TG",
+"rule": "Gemeinde CH"
+},
+"wurenlos": {
+"lat": 47.44914,
+"lon": 8.36321,
+"canton": "AG",
+"rule": "Gemeinde CH"
+},
+"zell": {
+"lat": 47.44903,
+"lon": 8.81491,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"zimikon": {
+"lat": 47.38053,
+"lon": 8.67285,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"zollikon": {
+"lat": 47.34219,
+"lon": 8.59014,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"zug": {
+"lat": 47.15155,
+"lon": 8.52127,
+"canton": "ZG",
+"rule": "Gemeinde CH"
+},
+"zumikon": {
+"lat": 47.33597,
+"lon": 8.62597,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"zurich": {
+"lat": 47.37721,
+"lon": 8.52731,
+"canton": "ZH",
+"rule": "Gemeinde"
+},
+"zurzach": {
+"lat": 47.57809,
+"lon": 8.29505,
+"canton": "AG",
+"rule": "Gemeinde CH"
+},
+"zweidlen": {
+"lat": 47.56148,
+"lon": 8.46746,
+"canton": "ZH",
+"rule": "Siedlung"
+},
+"zwillikon": {
+"lat": 47.2872,
+"lon": 8.43429,
+"canton": "ZH",
+"rule": "Siedlung"
+}
+}
